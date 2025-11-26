@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(php artisan:*)",
+      "Bash(php artisan cache:clear:*)",
+      "WebFetch(domain:abamais.com)",
+      "Bash(curl:*)",
+      "Bash(composer dump-autoload:*)",
+      "Bash(ren \"C:\\xampp\\htdocs\\neuro-rastro\\database\\migrations\\2025_11_14_005731_create_sessions_table.php\" \"2025_11_14_005731_create_treatment_sessions_table.php\")",
+      "Bash(python -m json.tool:*)",
+      "Bash(C:/xampp/apache/bin/httpd.exe -t -D DUMP_VHOSTS)",
+      "Bash(C:/xampp/htdocs/neuro-rastro/storage/logs/laravel.log)",
+      "Bash(timeout 10 bash:*)",
+      "Bash(cat:*)",
+      "Bash(timeout 15 bash:*)",
+      "Bash(php -r \"echo ''Log cleared. Please login at: http://teatividade.com.br/login'';\")",
+      "Bash(storage/logs/laravel.log)",
+      "Bash(php -r:*)",
+      "Bash(echo:*)",
+      "Bash(C:/xampp/apache/bin/httpd.exe -t)",
+      "Bash(php check_tenants.php:*)",
+      "Bash(php check_patient.php:*)",
+      "Bash(php:*)",
+      "Bash(findstr:*)",
+      "Bash(dir \"C:\\xampp\\htdocs\\neuro-rastro\\storage\\logs\")",
+      "Bash(powershell:*)",
+      "Bash(dir \"C:\\xampp\\htdocs\\neuro-rastro\\vendor\" /B)",
+      "Bash(del check_tenants_temp.php test_professional.php create_more_professionals.php test_controller.php verify_data.php)",
+      "Bash(del create_test_data.php test_schedules.php)",
+      "mcp__ide__getDiagnostics",
+      "Bash(del:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
